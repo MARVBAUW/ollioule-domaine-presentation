@@ -1,0 +1,100 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 60 30% 98%;
+    --foreground: 80 8% 12%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 80 8% 12%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 80 8% 12%;
+
+    --primary: 42 42% 70%;
+    --primary-foreground: 60 30% 98%;
+
+    --secondary: 40 30% 96%;
+    --secondary-foreground: 80 8% 12%;
+
+    --muted: 40 20% 92%;
+    --muted-foreground: 80 5% 40%;
+
+    --accent: 40 30% 90%;
+    --accent-foreground: 80 8% 12%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 60 30% 98%;
+
+    --border: 80 10% 88%;
+    --input: 80 10% 88%;
+    --ring: 42 42% 65%;
+
+    --radius: 0.5rem;
+  }
+
+  .dark {
+    --background: 80 8% 12%;
+    --foreground: 60 30% 98%;
+
+    --card: 80 8% 12%;
+    --card-foreground: 60 30% 98%;
+
+    --popover: 80 8% 12%;
+    --popover-foreground: 60 30% 98%;
+
+    --primary: 42 42% 75%;
+    --primary-foreground: 80 8% 12%;
+
+    --secondary: 80 7% 18%;
+    --secondary-foreground: 60 30% 98%;
+
+    --muted: 80 7% 18%;
+    --muted-foreground: 80 5% 65%;
+
+    --accent: 80 7% 18%;
+    --accent-foreground: 60 30% 98%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 60 30% 98%;
+
+    --border: 80 7% 18%;
+    --input: 80 7% 18%;
+    --ring: 42 42% 75%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-background text-foreground font-inter;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-playfair;
+  }
+}
+
+.section-container {
+  @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 md:py-24;
+}
+
+.progress-container {
+  @apply fixed top-0 left-0 w-1 h-full z-50;
+}
+
+.progress-bar {
+  @apply bg-beige-600 h-0 w-full transition-all duration-300;
+}
